@@ -1156,7 +1156,7 @@ export default function App() {
             </div>
           </div>
           <AlgorithmGrid
-            log={log}
+            log={currentLog}
             frame={frame}
             story={algorithmStory}
             activeStageId={activeStageId}
