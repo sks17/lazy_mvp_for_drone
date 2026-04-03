@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "title": "Refinery Sector Sweep",
+    "mission": "North Quadrant Replay",
+    "durationSeconds": 48
+  },
+  "world": {
+    "width": 28,
+    "height": 16,
+    "blocked": [[5, 2], [5, 3], [5, 4], [5, 5], [10, 6], [11, 6], [12, 6], [13, 6], [15, 2], [15, 3], [15, 4], [18, 10], [18, 11], [19, 11], [20, 11], [22, 4], [22, 5], [22, 6]],
+    "hazards": [[8, 8], [9, 8], [14, 9], [16, 12], [23, 9]],
+    "base": { "x": 2, "y": 2 }
+  },
+  "frames": [
+    {
+      "time": 0,
+      "drones": [
+        { "id": "dr-01", "label": "DR-01", "color": "#71f6ff", "position": { "x": 2, "y": 2 }, "battery": 96, "target": { "x": 18, "y": 8 }, "status": "transit" },
+        { "id": "dr-02", "label": "DR-02", "color": "#4f8fff", "position": { "x": 2, "y": 4 }, "battery": 92, "target": { "x": 15, "y": 13 }, "status": "transit" },
+        { "id": "dr-03", "label": "DR-03", "color": "#9f7bff", "position": { "x": 2, "y": 8 }, "battery": 88, "target": { "x": 23, "y": 3 }, "status": "transit" },
+        { "id": "dr-04", "label": "DR-04", "color": "#6dffc7", "position": { "x": 2, "y": 10 }, "battery": 90, "target": { "x": 24, "y": 13 }, "status": "transit" }
+      ],
+      "anomalies": [],
+      "summary": { "exploredPercent": 14, "activeAssignments": 4, "anomalyCount": 0 }
+    },
+    {
+      "time": 12,
+      "drones": [
+        { "id": "dr-01", "label": "DR-01", "color": "#71f6ff", "position": { "x": 14, "y": 3 }, "battery": 82.2, "target": { "x": 18, "y": 8 }, "status": "transit" },
+        { "id": "dr-02", "label": "DR-02", "color": "#4f8fff", "position": { "x": 10, "y": 8 }, "battery": 80.6, "target": { "x": 15, "y": 13 }, "status": "mapping" },
+        { "id": "dr-03", "label": "DR-03", "color": "#9f7bff", "position": { "x": 8, "y": 6 }, "battery": 75.4, "target": { "x": 23, "y": 3 }, "status": "transit" },
+        { "id": "dr-04", "label": "DR-04", "color": "#6dffc7", "position": { "x": 8, "y": 11 }, "battery": 80.2, "target": { "x": 24, "y": 13 }, "status": "transit" }
+      ],
+      "anomalies": [
+        { "id": "an-14", "kind": "standing_water", "location": { "x": 14, "y": 9 }, "confidence": 0.58, "active": true }
+      ],
+      "summary": { "exploredPercent": 32.6, "activeAssignments": 4, "anomalyCount": 1 }
+    },
+    {
+      "time": 24,
+      "drones": [
+        { "id": "dr-01", "label": "DR-01", "color": "#71f6ff", "position": { "x": 17, "y": 5 }, "battery": 68.4, "target": { "x": 18, "y": 8 }, "status": "survey" },
+        { "id": "dr-02", "label": "DR-02", "color": "#4f8fff", "position": { "x": 14, "y": 12 }, "battery": 69.2, "target": { "x": 15, "y": 13 }, "status": "mapping" },
+        { "id": "dr-03", "label": "DR-03", "color": "#9f7bff", "position": { "x": 15, "y": 4 }, "battery": 62.8, "target": { "x": 23, "y": 3 }, "status": "anomaly-watch" },
+        { "id": "dr-04", "label": "DR-04", "color": "#6dffc7", "position": { "x": 14, "y": 13 }, "battery": 70.3, "target": { "x": 24, "y": 13 }, "status": "relay" }
+      ],
+      "anomalies": [
+        { "id": "an-14", "kind": "standing_water", "location": { "x": 14, "y": 9 }, "confidence": 0.83, "active": true },
+        { "id": "an-17", "kind": "gas_leak", "location": { "x": 17, "y": 3 }, "confidence": 0.72, "active": true }
+      ],
+      "summary": { "exploredPercent": 51.2, "activeAssignments": 4, "anomalyCount": 2 }
+    },
+    {
+      "time": 36,
+      "drones": [
+        { "id": "dr-01", "label": "DR-01", "color": "#71f6ff", "position": { "x": 17, "y": 7 }, "battery": 54.6, "target": { "x": 18, "y": 8 }, "status": "survey" },
+        { "id": "dr-02", "label": "DR-02", "color": "#4f8fff", "position": { "x": 15, "y": 13 }, "battery": 57.8, "target": { "x": 15, "y": 13 }, "status": "mapping" },
+        { "id": "dr-03", "label": "DR-03", "color": "#9f7bff", "position": { "x": 21, "y": 3 }, "battery": 50.2, "target": { "x": 23, "y": 3 }, "status": "anomaly-watch" },
+        { "id": "dr-04", "label": "DR-04", "color": "#6dffc7", "position": { "x": 20, "y": 13 }, "battery": 60.5, "target": { "x": 24, "y": 13 }, "status": "relay" }
+      ],
+      "anomalies": [
+        { "id": "an-14", "kind": "standing_water", "location": { "x": 14, "y": 9 }, "confidence": 0.91, "active": true },
+        { "id": "an-17", "kind": "gas_leak", "location": { "x": 17, "y": 3 }, "confidence": 0.93, "active": true },
+        { "id": "an-03", "kind": "corrosion", "location": { "x": 3, "y": 9 }, "confidence": 0.61, "active": true }
+      ],
+      "summary": { "exploredPercent": 71.4, "activeAssignments": 4, "anomalyCount": 3 }
+    },
+    {
+      "time": 48,
+      "drones": [
+        { "id": "dr-01", "label": "DR-01", "color": "#71f6ff", "position": { "x": 17, "y": 8 }, "battery": 40.8, "target": { "x": 18, "y": 8 }, "status": "survey" },
+        { "id": "dr-02", "label": "DR-02", "color": "#4f8fff", "position": { "x": 15, "y": 13 }, "battery": 46.4, "target": { "x": 15, "y": 13 }, "status": "mapping" },
+        { "id": "dr-03", "label": "DR-03", "color": "#9f7bff", "position": { "x": 23, "y": 3 }, "battery": 37.6, "target": { "x": 23, "y": 3 }, "status": "anomaly-watch" },
+        { "id": "dr-04", "label": "DR-04", "color": "#6dffc7", "position": { "x": 24, "y": 13 }, "battery": 50.9, "target": { "x": 24, "y": 13 }, "status": "relay" }
+      ],
+      "anomalies": [
+        { "id": "an-14", "kind": "standing_water", "location": { "x": 14, "y": 9 }, "confidence": 0.91, "active": true },
+        { "id": "an-17", "kind": "gas_leak", "location": { "x": 17, "y": 3 }, "confidence": 0.97, "active": true },
+        { "id": "an-03", "kind": "corrosion", "location": { "x": 3, "y": 9 }, "confidence": 0.86, "active": true }
+      ],
+      "summary": { "exploredPercent": 88.6, "activeAssignments": 4, "anomalyCount": 3 }
+    }
+  ]
+}
